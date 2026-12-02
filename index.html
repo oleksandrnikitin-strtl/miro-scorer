@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <script src="https://miro.com/app/static/sdk/v2/miro.js"></script>
+    <script>
+      // Headless entry point: opens the scoring panel when the app icon is clicked.
+      async function init() {
+        miro.board.ui.on('icon:click', async () => {
+          await miro.board.ui.openPanel({ url: 'app.html' });
+        });
+      }
+      init();
+    </script>
+  </head>
+  <body></body>
+</html>
